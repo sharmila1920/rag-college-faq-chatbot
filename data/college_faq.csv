@@ -1,0 +1,31 @@
+id,category,question,answer
+1,Admissions,What is the minimum percentage required for admission to the B.Tech program?,"Candidates must have scored at least 60% in their 10+2 examination with Physics, Chemistry and Mathematics as compulsory subjects."
+2,Admissions,Is there an entrance exam for admission?,"Yes, admission is based on JEE Main rank or the college's own entrance test, whichever the candidate chooses at the time of application."
+3,Admissions,What documents are required at the time of admission?,"You need your 10th and 12th mark sheets, transfer certificate, migration certificate, entrance exam scorecard, passport size photographs and an identity proof such as Aadhaar card."
+4,Admissions,Can I apply for lateral entry into the second year?,"Yes, diploma holders in the relevant engineering branch can apply for lateral entry into the second year through the LEET examination."
+5,Admissions,What is the last date to submit the admission form?,The admission form submission typically closes by the second week of June every year. Exact dates are announced on the official website.
+6,Fees,What is the annual tuition fee for B.Tech courses?,"The annual tuition fee for B.Tech courses ranges between INR 95,000 to INR 1,20,000 depending on the branch chosen."
+7,Fees,Are there any scholarships available?,"Yes, the college offers merit-based scholarships for students scoring above 90% in 12th grade, and need-based scholarships for economically weaker sections."
+8,Fees,Can fees be paid in installments?,"Yes, fees can be paid in two installments per academic year, one at the start of each semester."
+9,Fees,Is there a fee refund policy if I leave the college?,"Refunds are processed as per UGC guidelines, with the refund percentage depending on the date of withdrawal from the program."
+10,Fees,What is the hostel fee per year?,"Hostel fees including mess charges are approximately INR 85,000 per year for a shared room."
+11,Academics,How many semesters are there in the B.Tech program?,The B.Tech program consists of 8 semesters spread across 4 years.
+12,Academics,What is the attendance requirement to sit for exams?,Students must maintain a minimum of 75% attendance in each subject to be eligible to appear for semester examinations.
+13,Academics,Is there a provision for branch change after first year?,"Yes, branch change is allowed after the first year based on CGPA and availability of seats, subject to approval from the academic council."
+14,Academics,What is the grading system followed?,The college follows a 10-point CGPA grading system as per the affiliating university's norms.
+15,Academics,Are backlogs allowed to carry forward?,"Yes, students can carry forward up to a maximum of 4 backlog subjects to the next academic year."
+16,Placements,What is the average placement package offered?,The average placement package for the last academic year was approximately INR 6.2 LPA across all branches.
+17,Placements,Which companies visit the campus for recruitment?,"Companies such as TCS, Infosys, Wipro, Cognizant, Accenture and several core engineering firms participate in campus placements."
+18,Placements,Is placement guaranteed after completing the course?,"Placement is not guaranteed, but the placement cell provides training, mock interviews and assists eligible students actively during the recruitment drives."
+19,Placements,What is the eligibility criteria to sit for placements?,"Students need a minimum CGPA of 6.0 with no active backlogs at the time of the placement drive to be eligible."
+20,Placements,Does the college provide internship opportunities?,"Yes, the college has tie-ups with several companies for 6-week and 6-month internship programs during the summer and final year."
+21,Hostel,Is hostel accommodation available for all students?,"Hostel accommodation is available on a first-come-first-serve basis, separately for boys and girls, subject to seat availability."
+22,Hostel,What facilities are provided in the hostel?,"Hostels provide Wi-Fi, laundry service, a common recreation room, 24-hour water and electricity backup and mess facilities."
+23,Hostel,Is there a curfew timing for hostel students?,"Yes, the hostel gates close at 9:30 PM on weekdays and 10:30 PM on weekends, with prior permission required for late entry."
+24,Library,What are the library working hours?,The library is open from 8:00 AM to 8:00 PM on all working days and from 9:00 AM to 4:00 PM on Saturdays.
+25,Library,How many books can a student issue at a time?,Undergraduate students can issue up to 3 books at a time for a period of 15 days.
+26,Examinations,When are mid-semester exams conducted?,Mid-semester exams are usually conducted in the 8th week of each semester as per the academic calendar.
+27,Examinations,What happens if I miss an exam due to medical reasons?,"Students can apply for a medical leave exemption with valid documents, and a re-exam will be scheduled by the examination cell."
+28,Campus,Does the college have a gym and sports facilities?,"Yes, the campus has a gymnasium, a basketball court, a cricket ground and an indoor games room available for all students."
+29,Campus,Is Wi-Fi available across the campus?,"Yes, high-speed Wi-Fi is available in classrooms, library, hostels and common areas across the campus."
+30,Transport,Does the college provide bus transportation?,"Yes, the college operates buses covering major routes in the city, and the transport fee is charged separately based on the distance slab."
